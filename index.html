@@ -3,180 +3,171 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Paul and Pen | Coloring Books</title>
-<meta name="description" content="Bold and easy coloring books for grown-ups: rangoli, snowflake mandalas, fantasy and more. Free printable sample pages.">
-<meta property="og:title" content="Paul and Pen | Coloring Books">
-<meta property="og:description" content="Bold and easy coloring books for grown-ups. Free printable sample pages.">
-<meta property="og:image" content="img/logo.png">
+<title>Paul and Pen | Bold &amp; Easy Coloring Books</title>
+<meta name="description" content="Bold and easy coloring books and pocket-size mini coloring books for adults and kids. Original designs, simple lines, no overwhelm.">
+<meta property="og:title" content="Paul and Pen | Bold & Easy Coloring Books">
+<meta property="og:description" content="Pocket-size mini coloring books and bold & easy coloring books for everyone.">
+<meta property="og:image" content="img/hero.jpg">
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital@0;1&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #fdf6ec; --card: #ffffff; --ink: #28201c; --muted: #6b5d55; --accent: #c2185b;
-    --btn: #28201c; --btn-ink: #ffffff; --line: #eadfd2;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #1b1714; --card: #26211d; --ink: #f6eee6; --muted: #bfb2a7; --accent: #f06292;
-      --btn: #f6eee6; --btn-ink: #1b1714; --line: #3a322c;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #1b1714; --card: #26211d; --ink: #f6eee6; --muted: #bfb2a7; --accent: #f06292;
-    --btn: #f6eee6; --btn-ink: #1b1714; --line: #3a322c;
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font-family: Lora, Georgia, serif; line-height: 1.55; }
-  .rainbow { height: 8px; background: linear-gradient(90deg,#e94f62,#f6923d,#fac846,#6ebe6e,#46a0d2,#8c64c8); }
-  main { max-width: 980px; margin: 0 auto; padding: 0 16px 48px; }
-  header { text-align: center; padding: 36px 0 12px; }
-  header img { width: 110px; height: 110px; border-radius: 50%; box-shadow: 0 6px 20px rgba(0,0,0,.12); }
-  h1 { font-family: "Playfair Display", Georgia, serif; font-size: clamp(32px, 6vw, 48px); margin: 14px 0 4px; }
-  .tag { color: var(--accent); font-style: italic; font-size: 19px; margin: 0; }
-  .social { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 18px 0 6px; }
-  .social a { border: 1.5px solid var(--line); border-radius: 999px; padding: 7px 16px; color: var(--ink); text-decoration: none; font-size: 15px; background: var(--card); }
-  .social a:hover { border-color: var(--accent); }
-  h2 { font-family: "Playfair Display", Georgia, serif; font-size: 28px; margin: 40px 0 6px; text-align: center; }
-  .sub { text-align: center; color: var(--muted); margin: 0 0 22px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 20px; }
-  .book { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
-  .covers { display: grid; grid-template-columns: 1fr 1fr; gap: 0; background: #efe6da; }
-  .covers img { width: 100%; aspect-ratio: 612/792; object-fit: cover; display: block; }
-  .covers .page { object-fit: contain; background: #fff; }
-  .nocover { aspect-ratio: 612/792; display: grid; place-items: center; text-align: center; padding: 16px; color: #fff;
-             font-family: "Playfair Display", serif; font-size: 26px; background: linear-gradient(160deg,#3b2a5c,#7b4fbf); grid-column: span 2; aspect-ratio: auto; min-height: 220px; }
-  .body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-  .body h3 { font-family: "Playfair Display", serif; font-size: 22px; margin: 0; }
-  .body p { margin: 0; color: var(--muted); font-size: 15.5px; }
-  .meta { font-size: 13.5px; color: var(--muted); }
-  .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: auto; padding-top: 8px; }
-  .btn { flex: 1; min-width: 120px; text-align: center; padding: 11px 14px; border-radius: 12px; text-decoration: none; font-weight: 600; font-size: 15px; }
-  .buy { background: var(--btn); color: var(--btn-ink); }
-  .free { border: 1.5px solid var(--btn); color: var(--ink); }
-  .note { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; margin-top: 34px; color: var(--muted); font-size: 15px; }
-  .note b { color: var(--ink); }
-  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 28px 16px 40px; }
+  :root { --bg:#fffaf3; --card:#ffffff; --ink:#1f1a17; --muted:#6b6058; --line:#efe3d3; --accent:#e8603c; --teal:#7fd1cf; --soft:#fdf1e3; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#191512; --card:#241f1b; --ink:#f7efe7; --muted:#c2b5a9; --line:#3a312b; --accent:#ff8a65; --teal:#3b8f8d; --soft:#221c18; } }
+  :root[data-theme="dark"] { --bg:#191512; --card:#241f1b; --ink:#f7efe7; --muted:#c2b5a9; --line:#3a312b; --accent:#ff8a65; --teal:#3b8f8d; --soft:#221c18; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:Nunito, system-ui, sans-serif; line-height:1.6; }
+  a { color:inherit; }
+  .bar { background:var(--teal); color:#10302f; text-align:center; font-weight:700; font-size:14px; padding:8px 16px; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:16px; max-width:1120px; margin:0 auto; padding:14px 16px; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
+  .brand img { width:58px; height:58px; border-radius:50%; border:3px solid var(--ink); }
+  .brand span { font-family:"Baloo 2", sans-serif; font-weight:800; font-size:26px; }
+  nav { display:flex; gap:20px; flex-wrap:wrap; font-weight:700; }
+  nav a { text-decoration:none; }
+  nav a:hover { color:var(--accent); }
+  .hero { background:var(--soft); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .hero img { display:block; width:100%; max-width:1300px; margin:0 auto; height:auto; }
+  main { max-width:1120px; margin:0 auto; padding:0 16px 40px; }
+  .intro { text-align:center; padding:36px 0 10px; }
+  h1, h2, h3 { font-family:"Baloo 2", sans-serif; line-height:1.15; }
+  h1 { font-size:clamp(30px,5vw,46px); margin:0 0 8px; }
+  .intro p { font-size:19px; color:var(--muted); margin:0 auto 22px; max-width:640px; }
+  .btn { display:inline-block; border:3px solid var(--ink); border-radius:999px; padding:12px 28px; font-weight:800; text-decoration:none; background:var(--card); font-size:17px; }
+  .btn:hover { background:var(--ink); color:var(--bg); }
+  .btn.small { padding:8px 18px; font-size:15px; border-width:2px; }
+  h2 { font-size:clamp(28px,4vw,40px); text-align:center; margin:56px 0 8px; }
+  .sub { text-align:center; color:var(--muted); margin:0 0 26px; }
+  .two { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:24px; }
+  .product { background:var(--card); border:1px solid var(--line); border-radius:22px; overflow:hidden; text-align:center; text-decoration:none; display:block; }
+  .product .pics { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; background:var(--soft); padding:14px; }
+  .product .pics img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:10px; background:#fff; }
+  .product h3 { font-size:26px; margin:16px 0 4px; text-decoration:underline; text-underline-offset:4px; }
+  .product p { color:var(--muted); margin:0 16px 20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr)); gap:22px; }
+  .book { background:var(--card); border:1px solid var(--line); border-radius:20px; overflow:hidden; display:flex; flex-direction:column; }
+  .book img { width:100%; aspect-ratio:1; object-fit:cover; display:block; border-bottom:1px solid var(--line); }
+  .book .tall { aspect-ratio:612/792; }
+  .book .b { padding:14px 16px 18px; display:flex; flex-direction:column; gap:6px; flex:1; }
+  .book h3 { margin:0; font-size:21px; }
+  .book p { margin:0; color:var(--muted); font-size:15px; flex:1; }
+  .tag { align-self:flex-start; font-size:12px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; background:var(--soft); border:1px solid var(--line); border-radius:999px; padding:3px 10px; }
+  .colored { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(150px,46%),1fr)); gap:14px; }
+  .colored img { width:100%; border-radius:14px; border:1px solid var(--line); display:block; }
+  .why { background:var(--teal); color:#10302f; border-radius:28px; padding:8px 22px 30px; margin-top:56px; }
+  .why h2 { margin-top:28px; }
+  .why .sub { color:#1d4846; }
+  .three { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr)); gap:20px; }
+  .three div { background:#ffffffcc; border-radius:20px; padding:20px; text-align:center; }
+  .three .ic { font-size:40px; }
+  .three h3 { margin:6px 0; font-size:22px; }
+  .three p { margin:0; }
+  .story { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); gap:24px; align-items:center; margin-top:40px; }
+  .story img { width:100%; border-radius:20px; border:1px solid var(--line); }
+  .story p { font-size:17px; }
+  .free { text-align:center; background:var(--card); border:3px dashed var(--ink); border-radius:24px; padding:26px 18px; margin-top:56px; }
+  .free h2 { margin-top:0; }
+  footer { text-align:center; color:var(--muted); padding:30px 16px 40px; border-top:1px solid var(--line); }
+  footer .social { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-bottom:10px; font-weight:700; }
 </style>
 </head>
 <body>
-<div class="rainbow"></div>
+<div class="bar">New: pocket-size Mini Coloring Books, coming soon on Amazon worldwide</div>
+<header>
+  <a class="brand" href="#"><img src="img/logo.png" alt="Paul and Pen logo"><span>Paul and Pen</span></a>
+  <nav>
+    <a href="#mini">Mini Books</a>
+    <a href="#books">Coloring Books</a>
+    <a href="all-books.html">All Books</a>
+    <a href="#free">Free Pages</a>
+    <a href="#about">About</a>
+    <a href="https://www.instagram.com/paulandpen.studio/">Contact</a>
+  </nav>
+</header>
+
+<section class="hero"><img src="img/hero.jpg" alt="Colored pages from Paul and Pen mini coloring books: chai, a cow, an auto rickshaw, a tortoise and a diya"></section>
+
 <main>
-  <header>
-    <img src="img/logo.png" alt="Paul and Pen logo">
-    <h1>Paul and Pen</h1>
-    <p class="tag">Bold &amp; easy coloring books for grown-ups</p>
-    <div class="social">
-      <a href="https://www.instagram.com/paulandpen.studio/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.youtube.com/@paulandpen" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://www.pinterest.com/paulandpenstudio/" target="_blank" rel="noopener">Pinterest</a>
-    </div>
-  </header>
+  <section class="intro">
+    <h1>Bold &amp; Easy Coloring, Made for Everyone</h1>
+    <p>Simple, original <b>mini coloring books</b> you can carry anywhere, and relaxing <b>coloring books</b> for adults and kids. Thick lines, big spaces, no overwhelm.</p>
+    <a class="btn" href="#mini">See Our Books</a>
+  </section>
 
-  <h2>Our books</h2>
-  <p class="sub">Big spaces, clean lines, single-sided pages. Try a free page before you buy.</p>
-  <div class="grid" id="books"></div>
-
-  <div class="note">
-    <b>Outside the US?</b> Each Amazon button opens the US store; Amazon will also offer the book in your local store (UK, Canada, Europe, Australia, Japan) where available.
-    <b>In India?</b> Paperbacks don't ship from Amazon.in yet, but every free sample page is yours to print at home.
+  <h2>Our Products</h2>
+  <p class="sub">Two kinds of books, one promise: coloring that feels calm and easy.</p>
+  <div class="two">
+    <a class="product" href="#mini">
+      <div class="pics"><img src="img/mini-desi-cover.jpg" alt="Mini Desi Doodles cover"><img src="img/mini-telugu-cover.jpg" alt="My First Telugu Letters cover"><img src="img/mini-tamil-cover.jpg" alt="My First Tamil Letters cover"></div>
+      <h3>Mini Coloring Books</h3>
+      <p>Pocket-size 6 x 6 in books with one bold design per page. Perfect for travel, waiting rooms and a five-minute break.</p>
+    </a>
+    <a class="product" href="#books">
+      <div class="pics"><img src="img/07-breathe-and-color.jpg" alt="Breathe and Color cover"><img src="img/03-snowflake-mandalas.jpg" alt="Snowflake Mandalas cover"><img src="img/08-celtic-knotwork.jpg" alt="Celtic Knotwork cover"></div>
+      <h3>Coloring Books</h3>
+      <p>Full-size bold &amp; easy books: mandalas, patterns, cozy scenes and puzzles, printed single-sided.</p>
+    </a>
   </div>
-</main>
-<footer>© Paul and Pen · paulandpen.studio@gmail.com · <a href="privacy.html" style="color:inherit">Privacy</a></footer>
 
-<script>
-// Add a new book here: cover/page images go in img/, sample PDF in free/.
-// BOOKS:START (generated by tools/golive.py from tools/live_books.json)
-const BOOKS = [
- {
-  "id": "10-chai-town-mysteries",
-  "title": "Chai Town Mysteries",
-  "meta": "80 Mysteries to Solve, with Answer Key",
-  "text": "Small mysteries, big satisfaction. 80 original logic grid puzzles, each set in a cozy scene from everyday Indian life",
-  "amazon": "https://www.amazon.com/dp/B0HRTHJX2R"
- },
- {
-  "id": "09-mandala-mazes",
-  "title": "Mandala Mazes",
-  "meta": "48 Mazes to Solve and Color, with Answer Key",
-  "text": "Find your way to the centre. 48 original circular mazes, each with exactly one solution",
-  "amazon": "https://www.amazon.com/dp/B0HRT8MKL5"
- },
- {
-  "id": "08-celtic-knotwork",
-  "title": "Celtic Knotwork",
-  "meta": "50 Interlaced Knot Designs",
-  "text": "Ribbons without end. 50 original designs: classic plaits, knot panels, diamonds and round medallions",
-  "amazon": "https://www.amazon.com/dp/B0HR63XFBF"
- },
- {
-  "id": "07-breathe-and-color",
-  "title": "Breathe & Color",
-  "meta": "50 Calming Designs with Gentle Breathing Prompts",
-  "text": "A little calm, one page at a time. 50 original designs: flowers, snowflakes, star medallions and kolam patterns",
-  "amazon": "https://www.amazon.com/dp/B0HR65JGCM"
- },
- {
-  "id": "06-kolam-connect-the-dots",
-  "title": "Kolam: Connect the Dots",
-  "meta": "48 Traditional Single-Line Designs",
-  "text": "Draw a morning ritual. 48 authentic single-line kolams, each one continuous line around a grid of pulli dots",
-  "amazon": "https://www.amazon.com/dp/B0HQ51BMLJ"
- },
- {
-  "id": "05-islamic-geometric-patterns",
-  "title": "Islamic Geometric Patterns",
-  "meta": "50 Star and Tile Designs",
-  "text": "A thousand years of stars. 50 original patterns, no two alike: classic 6-, 8- and 12-pointed stars and 12-pointed rosettes",
-  "amazon": "https://www.amazon.com/dp/B0HQ734Y6Z"
- },
- {
-  "id": "03-snowflake-mandalas",
-  "title": "Snowflake Mandalas",
-  "meta": "50 winter designs · 8.5 × 11 in · paperback",
-  "text": "Snowflakes built on the real geometry of snow: six arms, branches at 60 degrees. Bold single flakes, framed winter mandalas and drifting flurries.",
-  "amazon": "https://www.amazon.com/dp/B0HPB2DY9P"
- },
- {
-  "id": "04-snowflake-color-by-number",
-  "title": "Snowflake Color by Number",
-  "meta": "50 winter & Christmas designs · 8 colors",
-  "text": "Every space has a number, every number a color. Fill them in and a snowflake appears. A calm stocking stuffer for any level.",
-  "amazon": "https://www.amazon.com/dp/B0HPB4LQ73"
- },
- {
-  "id": "01-rangoli-kolam",
-  "title": "Rangoli & Kolam",
-  "meta": "30 traditional Indian designs · 8.5 × 11 in",
-  "text": "The patterns drawn at Indian doorsteps every morning: layered rangoli mandalas and sikku kolam looping around a grid of dots.",
-  "amazon": "https://www.amazon.com/dp/B0HNTJ2257"
- },
- {
-  "id": "02-rangoli-color-by-number",
-  "title": "Rangoli Color by Number",
-  "meta": "30 mandala designs · 8 colors",
-  "text": "Rangoli mandalas with a color key on every page. Any basic set of pencils or markers works.",
-  "amazon": "https://www.amazon.com/dp/B0HNTPRPT9"
- },
- {
-  "id": null,
-  "title": "Quiet Magic",
-  "meta": "Bold & easy fantasy coloring",
-  "text": "Witches, fairies, dragons and gentle creatures, in bold, easy lines.",
-  "amazon": "https://www.amazon.com/dp/B0HJNH76T5"
- }
-];
-// BOOKS:END
-const grid = document.getElementById("books");
-for (const b of BOOKS) {
-  const art = b.id
-    ? `<div class="covers"><img src="img/${b.id}.jpg" alt="${b.title} cover" loading="lazy"><img class="page" src="img/${b.id}-page.jpg" alt="Sample page from ${b.title}" loading="lazy"></div>`
-    : `<div class="covers"><div class="nocover">${b.title}</div></div>`;
-  const free = b.id ? `<a class="btn free" href="free/${b.id}-sample.pdf" download>Free page</a>` : "";
-  grid.insertAdjacentHTML("beforeend", `<article class="book">${art}<div class="body">
-    <h3>${b.title}</h3><div class="meta">${b.meta}</div><p>${b.text}</p>
-    <div class="actions"><a class="btn buy" href="${b.amazon}" target="_blank" rel="noopener">Buy on Amazon</a>${free}</div></div></article>`);
-}
-</script>
+  <h2 id="mini">Mini Coloring Books</h2>
+  <p class="sub">Small books, big smiles. New titles every month.</p>
+  <div class="grid">
+    <article class="book"><img src="img/mini-desi-cover.jpg" alt="Mini Desi Doodles cover"><div class="b"><span class="tag">Coming soon</span><h3>Mini Desi Doodles</h3><p>50 bold &amp; easy doodles: chai, kites, diyas, autos, jhumkas and more.</p></div></article>
+    <article class="book"><img src="img/mini-telugu-cover.jpg" alt="My First Telugu Letters cover"><div class="b"><span class="tag">Coming soon</span><h3>My First Telugu Letters</h3><p>33 Telugu letters to trace and color, each with a word and a picture.</p></div></article>
+    <article class="book"><img src="img/mini-tamil-cover.jpg" alt="My First Tamil Letters cover"><div class="b"><span class="tag">Coming soon</span><h3>My First Tamil Letters</h3><p>29 Tamil letters to trace and color, each with a word and a picture.</p></div></article>
+  </div>
+
+  <h2>See It Colored</h2>
+  <p class="sub">Every page is simple enough to finish in one sitting.</p>
+  <div class="colored">
+    <img src="img/82_chai.jpg" alt="Colored kulhad chai page"><img src="img/82_auto.jpg" alt="Colored auto rickshaw page"><img src="img/83_aavu.jpg" alt="Colored cow page with Telugu letter">
+    <img src="img/82_diya.jpg" alt="Colored diya page"><img src="img/83_kappa.jpg" alt="Colored frog page with Telugu letter"><img src="img/84_aamai.jpg" alt="Colored tortoise page with Tamil letter">
+  </div>
+
+  <h2 id="books">Coloring Books on Amazon</h2>
+  <p class="sub">Available now, shipped worldwide by Amazon.</p>
+  <div class="grid">
+    <article class="book"><img class="tall" src="img/07-breathe-and-color.jpg" alt="Breathe and Color cover"><div class="b"><h3>Breathe &amp; Color</h3><p>50 calming designs with gentle breathing prompts.</p><a class="btn small" href="https://www.amazon.com/dp/B0HR65JGCM">Buy on Amazon</a></div></article>
+    <article class="book"><img class="tall" src="img/03-snowflake-mandalas.jpg" alt="Snowflake Mandalas cover"><div class="b"><h3>Snowflake Mandalas</h3><p>50 winter snowflake mandalas, bold and easy.</p><a class="btn small" href="https://www.amazon.com/dp/B0HPB2DY9P">Buy on Amazon</a></div></article>
+    <article class="book"><img class="tall" src="img/08-celtic-knotwork.jpg" alt="Celtic Knotwork cover"><div class="b"><h3>Celtic Knotwork</h3><p>50 original interlaced knot designs.</p><a class="btn small" href="https://www.amazon.com/dp/B0HR63XFBF">Buy on Amazon</a></div></article>
+    <article class="book"><img class="tall" src="img/09-mandala-mazes.jpg" alt="Mandala Mazes cover"><div class="b"><h3>Mandala Mazes</h3><p>48 round mazes to solve, then color.</p><a class="btn small" href="https://www.amazon.com/dp/B0HRT8MKL5">Buy on Amazon</a></div></article>
+    <article class="book"><img class="tall" src="img/10-chai-town-mysteries.jpg" alt="Chai Town Mysteries cover"><div class="b"><h3>Chai Town Mysteries</h3><p>80 cozy logic puzzles with an answer key.</p><a class="btn small" href="https://www.amazon.com/dp/B0HRTHJX2R">Buy on Amazon</a></div></article>
+    <article class="book"><img class="tall" src="img/01-rangoli-kolam.jpg" alt="Rangoli and Kolam cover"><div class="b"><h3>Rangoli &amp; Kolam</h3><p>30 traditional floor-art designs to color.</p><a class="btn small" href="https://www.amazon.com/dp/B0HNTJ2257">Buy on Amazon</a></div></article>
+  </div>
+
+  <section class="why" id="about">
+    <h2>Why Choose Paul and Pen</h2>
+    <p class="sub">Coloring should feel like a break, not a test.</p>
+    <div class="three">
+      <div><div class="ic">✏️</div><h3>Original Designs</h3><p>Every page is drawn by us, never copied, so you won't find it anywhere else.</p></div>
+      <div><div class="ic">🖍️</div><h3>Bold &amp; Easy</h3><p>Thick lines and big spaces: relaxing for adults, friendly for kids, no tiny details.</p></div>
+      <div><div class="ic">🎒</div><h3>Color Anywhere</h3><p>Pocket-size minis for travel, waiting rooms, school bags and chai breaks.</p></div>
+    </div>
+  </section>
+
+  <section class="story">
+    <img src="img/hero.jpg" alt="A spread of colored mini coloring book pages">
+    <div>
+      <h2 style="text-align:left;margin-top:0">Our Story</h2>
+      <p>Paul and Pen is a small creative studio that makes simple, happy coloring books. We started with one idea: coloring should calm you down, not stress you out.</p>
+      <p>So we draw every design ourselves, keep the lines bold and the spaces big, and print one design per page. From cozy everyday doodles to first letters in Telugu and Tamil, each book is made to be finished, enjoyed and shared.</p>
+    </div>
+  </section>
+
+  <section class="free" id="free">
+    <h2>Free Coloring Pages</h2>
+    <p class="sub">Try before you buy: download a free printable page from our books.</p>
+    <a class="btn" href="all-books.html">Get Free Pages</a>
+  </section>
+</main>
+
+<footer>
+  <div class="social">
+    <a href="https://www.instagram.com/paulandpen.studio/">Instagram</a>
+    <a href="https://www.youtube.com/@paulandpen">YouTube</a>
+    <a href="https://www.pinterest.com/paulandpenstudio/">Pinterest</a>
+  </div>
+  <div>© 2026 Paul and Pen · Bold &amp; easy coloring, made for everyone</div>
+</footer>
 </body>
 </html>
